@@ -9,7 +9,7 @@
   },
   "keywords": [],
   "author": "Peter Watters",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "auth0-js": "^9.13.2",
     "history": "^4.7.2",
